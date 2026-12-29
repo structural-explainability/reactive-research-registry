@@ -1,0 +1,160 @@
+diff --git a/SE/StructuralAssurability/Layer20_Semantics/Accessibility.lean b/SE/StructuralAssurability/Layer20_Semantics/Accessibility.lean
+index b6bcc70..4b0a0ee 100644
+--- a/SE/StructuralAssurability/Layer20_Semantics/Accessibility.lean
++++ b/SE/StructuralAssurability/Layer20_Semantics/Accessibility.lean
+@@ -9,6 +9,8 @@ public import SE.StructuralAssurability.Layer10_Foundation.Evaluator
+ public import SE.StructuralAssurability.Layer10_Foundation.Evidence
+ public import SE.StructuralAssurability.Layer20_Semantics.Resources
+ 
++open scoped MathlibMini
++
+ namespace SE.StructuralAssurability
+ 
+ universe
+diff --git a/SE/StructuralAssurability/Layer20_Semantics/Materiality.lean b/SE/StructuralAssurability/Layer20_Semantics/Materiality.lean
+index c8b82a0..268f3d8 100644
+--- a/SE/StructuralAssurability/Layer20_Semantics/Materiality.lean
++++ b/SE/StructuralAssurability/Layer20_Semantics/Materiality.lean
+@@ -8,6 +8,8 @@ module
+ public import SE.StructuralAssurability.Layer10_Foundation.Claim
+ public import SE.StructuralAssurability.Layer10_Foundation.Evidence
+ 
++open scoped MathlibMini
++
+ namespace SE.StructuralAssurability
+ 
+ universe uWorld uEvidence
+diff --git a/SE/StructuralAssurability/Layer20_Semantics/Resources.lean b/SE/StructuralAssurability/Layer20_Semantics/Resources.lean
+index bd4e93f..e5f535d 100644
+--- a/SE/StructuralAssurability/Layer20_Semantics/Resources.lean
++++ b/SE/StructuralAssurability/Layer20_Semantics/Resources.lean
+@@ -7,6 +7,8 @@ module
+ 
+ public import SE.StructuralAssurability.Layer10_Foundation.Evidence
+ 
++open scoped MathlibMini
++
+ namespace SE.StructuralAssurability
+ 
+ universe uSystem uEvidence uBudget
+diff --git a/SE/StructuralAssurability/Layer30_Core/Capability.lean b/SE/StructuralAssurability/Layer30_Core/Capability.lean
+index 3807d6d..6f3abc5 100644
+--- a/SE/StructuralAssurability/Layer30_Core/Capability.lean
++++ b/SE/StructuralAssurability/Layer30_Core/Capability.lean
+@@ -9,6 +9,8 @@ public import SE.StructuralAssurability.Layer10_Foundation.Context
+ public import SE.StructuralAssurability.Layer20_Semantics.Accessibility
+ public import SE.StructuralAssurability.Layer20_Semantics.Materiality
+ 
++open scoped MathlibMini
++
+ namespace SE.StructuralAssurability
+ 
+ universe
+diff --git a/SE/StructuralAssurability/Layer50_Properties/Controllability.lean b/SE/StructuralAssurability/Layer50_Properties/Controllability.lean
+index ff3be1b..518a128 100644
+--- a/SE/StructuralAssurability/Layer50_Properties/Controllability.lean
++++ b/SE/StructuralAssurability/Layer50_Properties/Controllability.lean
+@@ -5,6 +5,7 @@ Authors: Denise M. Case
+ -/
+ module
+ public import SE.StructuralAssurability.Layer50_Properties.CandidateDimension
++open scoped MathlibMini
+ namespace SE.StructuralAssurability
+ universe uSystem uCondition uIntervention
+ /--
+diff --git a/SE/StructuralAssurability/Layer50_Properties/EvidenceCoverage.lean b/SE/StructuralAssurability/Layer50_Properties/EvidenceCoverage.lean
+index 58470f3..6f28efe 100644
+--- a/SE/StructuralAssurability/Layer50_Properties/EvidenceCoverage.lean
++++ b/SE/StructuralAssurability/Layer50_Properties/EvidenceCoverage.lean
+@@ -5,6 +5,7 @@ Authors: Denise M. Case
+ -/
+ module
+ public import SE.StructuralAssurability.Layer50_Properties.CandidateDimension
++open scoped MathlibMini
+ namespace SE.StructuralAssurability
+ universe uSystem uCoverageElement
+ /--
+diff --git a/SE/StructuralAssurability/Layer50_Properties/Independence.lean b/SE/StructuralAssurability/Layer50_Properties/Independence.lean
+index c4c9b8e..b5b650b 100644
+--- a/SE/StructuralAssurability/Layer50_Properties/Independence.lean
++++ b/SE/StructuralAssurability/Layer50_Properties/Independence.lean
+@@ -5,6 +5,7 @@ Authors: Denise M. Case
+ -/
+ module
+ public import SE.StructuralAssurability.Layer50_Properties.CandidateDimension
++open scoped MathlibMini
+ namespace SE.StructuralAssurability
+ universe uSystem uEvidence uSubject
+ /--
+diff --git a/SE/StructuralAssurability/Layer50_Properties/Integrity.lean b/SE/StructuralAssurability/Layer50_Properties/Integrity.lean
+index b05b2ba..6581d0e 100644
+--- a/SE/StructuralAssurability/Layer50_Properties/Integrity.lean
++++ b/SE/StructuralAssurability/Layer50_Properties/Integrity.lean
+@@ -5,6 +5,7 @@ Authors: Denise M. Case
+ -/
+ module
+ public import SE.StructuralAssurability.Layer50_Properties.CandidateDimension
++open scoped MathlibMini
+ namespace SE.StructuralAssurability
+ universe uSystem uEvidence
+ /--
+diff --git a/SE/StructuralAssurability/Layer50_Properties/Observability.lean b/SE/StructuralAssurability/Layer50_Properties/Observability.lean
+index 0dfc098..2f4b26b 100644
+--- a/SE/StructuralAssurability/Layer50_Properties/Observability.lean
++++ b/SE/StructuralAssurability/Layer50_Properties/Observability.lean
+@@ -5,6 +5,7 @@ Authors: Denise M. Case
+ -/
+ module
+ public import SE.StructuralAssurability.Layer50_Properties.CandidateDimension
++open scoped MathlibMini
+ namespace SE.StructuralAssurability
+ universe uSystem uObservable
+ /--
+diff --git a/SE/StructuralAssurability/Layer50_Properties/Reconstructability.lean b/SE/StructuralAssurability/Layer50_Properties/Reconstructability.lean
+index 7a135eb..b15bfe3 100644
+--- a/SE/StructuralAssurability/Layer50_Properties/Reconstructability.lean
++++ b/SE/StructuralAssurability/Layer50_Properties/Reconstructability.lean
+@@ -5,6 +5,7 @@ Authors: Denise M. Case
+ -/
+ module
+ public import SE.StructuralAssurability.Layer50_Properties.CandidateDimension
++open scoped MathlibMini
+ namespace SE.StructuralAssurability
+ universe uSystem uReconstructionTarget
+ /--
+diff --git a/SE/StructuralAssurability/Layer50_Properties/Traceability.lean b/SE/StructuralAssurability/Layer50_Properties/Traceability.lean
+index 88f8112..e30ba59 100644
+--- a/SE/StructuralAssurability/Layer50_Properties/Traceability.lean
++++ b/SE/StructuralAssurability/Layer50_Properties/Traceability.lean
+@@ -5,6 +5,7 @@ Authors: Denise M. Case
+ -/
+ module
+ public import SE.StructuralAssurability.Layer50_Properties.CandidateDimension
++open scoped MathlibMini
+ namespace SE.StructuralAssurability
+ universe uSystem uEvidence uTraceTarget
+ /--
+diff --git a/SE/StructuralAssurability/Layer90_Examples/Case1_UnauthorizedAction.lean b/SE/StructuralAssurability/Layer90_Examples/Case1_UnauthorizedAction.lean
+index 693efaf..c58b271 100644
+--- a/SE/StructuralAssurability/Layer90_Examples/Case1_UnauthorizedAction.lean
++++ b/SE/StructuralAssurability/Layer90_Examples/Case1_UnauthorizedAction.lean
+@@ -7,6 +7,7 @@ module
+ public import SE.StructuralAssurability.Layer30_Core.Bounds
+ public import SE.StructuralAssurability.Layer60_Theorems
+ public import SE.StructuralAssurability.Layer90_Examples.Architectures
++open scoped MathlibMini
+ namespace SE.StructuralAssurability
+ /--
+ Evidence classes used in the unauthorized-consequential-action example.
+diff --git a/SE/StructuralAssurability/Layer90_Examples/Case3_Incomparability.lean b/SE/StructuralAssurability/Layer90_Examples/Case3_Incomparability.lean
+index 7ee0b1b..bba98e1 100644
+--- a/SE/StructuralAssurability/Layer90_Examples/Case3_Incomparability.lean
++++ b/SE/StructuralAssurability/Layer90_Examples/Case3_Incomparability.lean
+@@ -6,6 +6,7 @@ Authors: Denise M. Case
+ module
+ public import SE.StructuralAssurability.Layer60_Theorems
+ public import SE.StructuralAssurability.Layer90_Examples.Architectures
++open scoped MathlibMini
+ namespace SE.StructuralAssurability
+ /-- Evidence classes used by the incomparability example. -/
+ public inductive Case3Evidence where

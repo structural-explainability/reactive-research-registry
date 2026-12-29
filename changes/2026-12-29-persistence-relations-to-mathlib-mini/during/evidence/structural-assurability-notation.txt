@@ -1,0 +1,25 @@
+se-theory-structural-assurability e462060 on Lean v4.37.1
+
+== with mathlib-mini v0.2.0 (9d41828)
+Build completed successfully (121 jobs).
+
+== with mathlib-mini 02b917a plus the uncommitted Lean upgrade
+error: SE/StructuralAssurability/Layer20_Semantics/Resources.lean:44:52: unexpected token '}'; expected '=>'
+error: SE/StructuralAssurability/Layer20_Semantics/Materiality.lean:46:38: unexpected token '}'; expected '=>'
+error: SE/StructuralAssurability/Layer50_Properties/Observability.lean:34:45: unexpected token '}'; expected '=>'
+error: SE/StructuralAssurability/Layer50_Properties/Controllability.lean:35:52: unexpected token '}'; expected '=>'
+error: SE/StructuralAssurability/Layer50_Properties/Controllability.lean:46:56: unexpected token '}'; expected '=>'
+error: SE/StructuralAssurability/Layer50_Properties/Traceability.lean:35:51: unexpected token '}'; expected '=>'
+error: SE/StructuralAssurability/Layer50_Properties/Reconstructability.lean:32:48: unexpected token '}'; expected '=>'
+error: SE/StructuralAssurability/Layer50_Properties/Independence.lean:49:61: unexpected token '}'; expected '=>'
+error: SE/StructuralAssurability/Layer50_Properties/Integrity.lean:48:61: unexpected token '}'; expected '=>'
+error: SE/StructuralAssurability/Layer50_Properties/EvidenceCoverage.lean:32:42: unexpected token '}'; expected '=>'
+- SE.StructuralAssurability.Layer20_Semantics.Resources
+- SE.StructuralAssurability.Layer20_Semantics.Materiality
+- SE.StructuralAssurability.Layer50_Properties.Observability
+- SE.StructuralAssurability.Layer50_Properties.Controllability
+- SE.StructuralAssurability.Layer50_Properties.Traceability
+- SE.StructuralAssurability.Layer50_Properties.Reconstructability
+- SE.StructuralAssurability.Layer50_Properties.Independence
+- SE.StructuralAssurability.Layer50_Properties.Integrity
+- SE.StructuralAssurability.Layer50_Properties.EvidenceCoverage

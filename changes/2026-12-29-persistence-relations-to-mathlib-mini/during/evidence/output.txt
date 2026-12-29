@@ -1,0 +1,10 @@
+info: old-new-closures: no previous manifest, creating one from scratch
+info: se-theory-persistence: materializing new dependency
+info: se-theory-persistence: fetching revision 'v0.10.0' from https://github.com/structural-explainability/se-theory-persistence.git
+info: se-theory-persistence: checking out revision '605429ce7b6f5c83db60494c89ef70ca24fe94eb'
+info: toolchain not updated; already up-to-date
+ℹ [71/73] Built OldNewClosures (347ms)
+info: OldNewClosures.lean:56:0: 'reach_iff_reflTransGen' does not depend on any axioms
+info: OldNewClosures.lean:57:0: 'generated_iff_eqvGen' does not depend on any axioms
+info: OldNewClosures.lean:58:0: 'symmStep_iff_symmGen' does not depend on any axioms
+Build completed successfully (73 jobs).

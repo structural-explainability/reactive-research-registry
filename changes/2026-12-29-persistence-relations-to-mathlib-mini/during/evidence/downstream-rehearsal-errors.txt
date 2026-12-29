@@ -1,0 +1,13 @@
+== se-theory-transformation-persistence, before its case lines were updated
+error: SE/TransformationPersistence/Observer.lean:96:13: Tactic `rcases` failed: `hr : M.1` is not an inductive datatype
+error: SE/TransformationPersistence/Observer.lean:99:25: Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression
+  ih
+has type `M.1` which does not have the necessary form.
+error: SE/TransformationPersistence/Observer.lean:100:33: Invalid field notation: Field projection operates on types of the form `C ...` where C is a constant. The expression
+  ih1
+has type `M.1` which does not have the necessary form.
+
+== se-theory-individuation, before its case lines were updated
+error: SE/Individuation/Structural/BoundaryCompatibility.lean:62:39: Application type mismatch: The argument
+error: SE/Individuation/Structural/BoundaryCompatibility.lean:64:42: Application type mismatch: The argument
+error: SE/Individuation/Structural/BoundaryCompatibility.lean:65:51: Application type mismatch: The argument

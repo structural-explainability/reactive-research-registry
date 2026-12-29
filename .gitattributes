@@ -1,7 +1,7 @@
 # ============================================================
-# .gitattributes (ALL-REPOS)
+# .gitattributes (ALL-REPOS + CUSTOM)
 # ============================================================
-# Updated: 2026-09-25
+# Updated: 2026-12-29
 #
 # REQ: All professional GitHub repositories SHOULD include .gitattributes.
 # WHY: Keep line endings, diffs, merges, and file classification consistent
@@ -207,3 +207,10 @@ desktop.ini  binary
 # WHY: Exclude documentation and tests from GitHub language statistics.
 docs/**   linguist-documentation
 tests/**  linguist-documentation
+
+
+# === Research records ===
+
+# CUSTOM: Records are kept byte for byte, exactly as produced.
+snapshots/**  -text
+changes/**    -text

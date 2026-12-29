@@ -1,0 +1,25 @@
+
+/-! Planted violations. -/
+namespace SE.Persistence.Planted
+@[expose] public section
+/-- P1 theorem argument. -/
+theorem p1_unusedThm (n m : Nat) (_h : n = n) : n + 0 = n := rfl
+/-- P2 definition argument. -/
+def p2_unusedDef (n m : Nat) : Nat := n
+def p3_undocumented (n : Nat) : Nat := n
+/-- P4 tautology. -/
+theorem p4_synTaut (n : Nat) : n = n := rfl
+/-- P5 unused have in a proof. -/
+theorem p5_unusedHave (n : Nat) (h : n = 1) : 1 = n := by
+  have k : n * 1 = n := Nat.mul_one n
+  exact h.symm
+/-- P6 simp lemma whose left side simplifies. -/
+@[simp] theorem p6_simpNF (n : Nat) : Nat.succ (n * 1 + 0) = Nat.succ n := by simp
+/-- An operation. -/
+def op (_a _b : Nat) : Nat := 0
+/-- P7 commutativity as simp. -/
+@[simp] theorem p7_simpComm (a b : Nat) : op a b = op b a := rfl
+end
+/-- P9 hidden definition argument. -/
+public def p9_hiddenBody (n m : Nat) : Nat := n
+end SE.Persistence.Planted

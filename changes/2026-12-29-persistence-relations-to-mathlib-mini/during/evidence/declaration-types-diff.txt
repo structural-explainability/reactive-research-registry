@@ -1,0 +1,48 @@
+126,135c126
+< SE.Persistence.Generated | inductive | {C : Type} → (C → C → Prop) → C → C → Prop
+< SE.Persistence.Generated.below | inductive | {C : Type} → {r : C → C → Prop} → {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop} → {a a_1 : C} → SE.Persistence.Generated r a a_1 → Prop
+< SE.Persistence.Generated.below.casesOn | def | ∀ {C : Type} {r : C → C → Prop} {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop} {motive_1 : {a a_1 : C} → (t : SE.Persistence.Generated r a a_1) → SE.Persistence.Generated.below t → Prop} {a a_1 : C} {t : SE.Persistence.Generated r a a_1} (t_1 : SE.Persistence.Generated.below t), (∀ {x y : C} (a : r x y), motive_1 ⋯ ⋯) → (∀ (x : C), motive_1 ⋯ ⋯) → (∀ {x y : C} (a : SE.Persistence.Generated r x y) (ih : SE.Persistence.Generated.below a) (a_ih : motive x y a), motive_1 ⋯ ⋯) → (∀ {x y z : C} (a : SE.Persistence.Generated r x y) (a_2 : SE.Persistence.Generated r y z) (ih : SE.Persistence.Generated.below a) (a_ih : motive x y a) (ih_1 : SE.Persistence.Generated.below a_2) (a_ih_1 : motive y z a_2), motive_1 ⋯ ⋯) → motive_1 t t_1
+< SE.Persistence.Generated.below.rec | recursor | ∀ {C : Type} {r : C → C → Prop} {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop} {motive_1 : {a a_1 : C} → (t : SE.Persistence.Generated r a a_1) → SE.Persistence.Generated.below t → Prop}, (∀ {x y : C} (a : r x y), motive_1 ⋯ ⋯) → (∀ (x : C), motive_1 ⋯ ⋯) → (∀ {x y : C} (a : SE.Persistence.Generated r x y) (ih : SE.Persistence.Generated.below a) (a_ih : motive x y a), motive_1 a ih → motive_1 ⋯ ⋯) → (∀ {x y z : C} (a : SE.Persistence.Generated r x y) (a_1 : SE.Persistence.Generated r y z) (ih : SE.Persistence.Generated.below a) (a_ih : motive x y a) (ih_1 : SE.Persistence.Generated.below a_1) (a_ih_1 : motive y z a_1), motive_1 a ih → motive_1 a_1 ih_1 → motive_1 ⋯ ⋯) → ∀ {a a_1 : C} {t : SE.Persistence.Generated r a a_1} (t_1 : SE.Persistence.Generated.below t), motive_1 t t_1
+< SE.Persistence.Generated.below.refl | constructor | ∀ {C : Type} {r : C → C → Prop} {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop} (x : C), SE.Persistence.Generated.below ⋯
+< SE.Persistence.Generated.below.rel | constructor | ∀ {C : Type} {r : C → C → Prop} {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop} {x y : C} (a : r x y), SE.Persistence.Generated.below ⋯
+< SE.Persistence.Generated.below.symm | constructor | ∀ {C : Type} {r : C → C → Prop} {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop} {x y : C} (a : SE.Persistence.Generated r x y), SE.Persistence.Generated.below a → motive x y a → SE.Persistence.Generated.below ⋯
+< SE.Persistence.Generated.below.trans | constructor | ∀ {C : Type} {r : C → C → Prop} {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop} {x y z : C} (a : SE.Persistence.Generated r x y) (a_1 : SE.Persistence.Generated r y z), SE.Persistence.Generated.below a → motive x y a → SE.Persistence.Generated.below a_1 → motive y z a_1 → SE.Persistence.Generated.below ⋯
+< SE.Persistence.Generated.brecOn | theorem | ∀ {C : Type} {r : C → C → Prop} {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop} {a a_1 : C} (t : SE.Persistence.Generated r a a_1), (∀ (a a_2 : C) (t : SE.Persistence.Generated r a a_2), SE.Persistence.Generated.below t → motive a a_2 t) → motive a a_1 t
+< SE.Persistence.Generated.casesOn | def | ∀ {C : Type} {r : C → C → Prop} {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop} {a a_1 : C} (t : SE.Persistence.Generated r a a_1), (∀ {x y : C} (a : r x y), motive x y ⋯) → (∀ (x : C), motive x x ⋯) → (∀ {x y : C} (a : SE.Persistence.Generated r x y), motive y x ⋯) → (∀ {x y z : C} (a : SE.Persistence.Generated r x y) (a_2 : SE.Persistence.Generated r y z), motive x z ⋯) → motive a a_1 t
+---
+> SE.Persistence.Generated | def | {C : Type} → (C → C → Prop) → C → C → Prop
+140,144c131,133
+< SE.Persistence.Generated.rec | recursor | ∀ {C : Type} {r : C → C → Prop} {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop}, (∀ {x y : C} (a : r x y), motive x y ⋯) → (∀ (x : C), motive x x ⋯) → (∀ {x y : C} (a : SE.Persistence.Generated r x y), motive x y a → motive y x ⋯) → (∀ {x y z : C} (a : SE.Persistence.Generated r x y) (a_1 : SE.Persistence.Generated r y z), motive x y a → motive y z a_1 → motive x z ⋯) → ∀ {a a_1 : C} (t : SE.Persistence.Generated r a a_1), motive a a_1 t
+< SE.Persistence.Generated.recOn | def | ∀ {C : Type} {r : C → C → Prop} {motive : (a a_1 : C) → SE.Persistence.Generated r a a_1 → Prop} {a a_1 : C} (t : SE.Persistence.Generated r a a_1), (∀ {x y : C} (a : r x y), motive x y ⋯) → (∀ (x : C), motive x x ⋯) → (∀ {x y : C} (a : SE.Persistence.Generated r x y), motive x y a → motive y x ⋯) → (∀ {x y z : C} (a : SE.Persistence.Generated r x y) (a_2 : SE.Persistence.Generated r y z), motive x y a → motive y z a_2 → motive x z ⋯) → motive a a_1 t
+< SE.Persistence.Generated.refl | constructor | ∀ {C : Type} {r : C → C → Prop} (x : C), SE.Persistence.Generated r x x
+< SE.Persistence.Generated.rel | constructor | ∀ {C : Type} {r : C → C → Prop} {x y : C}, r x y → SE.Persistence.Generated r x y
+< SE.Persistence.Generated.symm | constructor | ∀ {C : Type} {r : C → C → Prop} {x y : C}, SE.Persistence.Generated r x y → SE.Persistence.Generated r y x
+---
+> SE.Persistence.Generated.refl | theorem | ∀ {C : Type} {r : C → C → Prop} (x : C), SE.Persistence.Generated r x x
+> SE.Persistence.Generated.rel | theorem | ∀ {C : Type} {r : C → C → Prop} {x y : C}, r x y → SE.Persistence.Generated r x y
+> SE.Persistence.Generated.symm | theorem | ∀ {C : Type} {r : C → C → Prop} {x y : C}, SE.Persistence.Generated r x y → SE.Persistence.Generated r y x
+146c135
+< SE.Persistence.Generated.trans | constructor | ∀ {C : Type} {r : C → C → Prop} {x y z : C}, SE.Persistence.Generated r x y → SE.Persistence.Generated r y z → SE.Persistence.Generated r x z
+---
+> SE.Persistence.Generated.trans | theorem | ∀ {C : Type} {r : C → C → Prop} {x y z : C}, SE.Persistence.Generated r x y → SE.Persistence.Generated r y z → SE.Persistence.Generated r x z
+176,183c165
+< SE.Persistence.Reach | inductive | {C : Type} → (C → C → Prop) → C → C → Prop
+< SE.Persistence.Reach.below | inductive | {C : Type} → {r : C → C → Prop} → {x : C} → {motive : (a : C) → SE.Persistence.Reach r x a → Prop} → {a : C} → SE.Persistence.Reach r x a → Prop
+< SE.Persistence.Reach.below.casesOn | def | ∀ {C : Type} {r : C → C → Prop} {x : C} {motive : (a : C) → SE.Persistence.Reach r x a → Prop} {motive_1 : {a : C} → (t : SE.Persistence.Reach r x a) → SE.Persistence.Reach.below t → Prop} {a : C} {t : SE.Persistence.Reach r x a} (t_1 : SE.Persistence.Reach.below t), motive_1 ⋯ ⋯ → (∀ {y z : C} (a : SE.Persistence.Reach r x y) (a_1 : r y z) (ih : SE.Persistence.Reach.below a) (a_ih : motive y a), motive_1 ⋯ ⋯) → motive_1 t t_1
+< SE.Persistence.Reach.below.rec | recursor | ∀ {C : Type} {r : C → C → Prop} {x : C} {motive : (a : C) → SE.Persistence.Reach r x a → Prop} {motive_1 : {a : C} → (t : SE.Persistence.Reach r x a) → SE.Persistence.Reach.below t → Prop}, motive_1 ⋯ ⋯ → (∀ {y z : C} (a : SE.Persistence.Reach r x y) (a_1 : r y z) (ih : SE.Persistence.Reach.below a) (a_ih : motive y a), motive_1 a ih → motive_1 ⋯ ⋯) → ∀ {a : C} {t : SE.Persistence.Reach r x a} (t_1 : SE.Persistence.Reach.below t), motive_1 t t_1
+< SE.Persistence.Reach.below.refl | constructor | ∀ {C : Type} {r : C → C → Prop} {x : C} {motive : (a : C) → SE.Persistence.Reach r x a → Prop}, SE.Persistence.Reach.below ⋯
+< SE.Persistence.Reach.below.tail | constructor | ∀ {C : Type} {r : C → C → Prop} {x : C} {motive : (a : C) → SE.Persistence.Reach r x a → Prop} {y z : C} (a : SE.Persistence.Reach r x y) (a_1 : r y z), SE.Persistence.Reach.below a → motive y a → SE.Persistence.Reach.below ⋯
+< SE.Persistence.Reach.brecOn | theorem | ∀ {C : Type} {r : C → C → Prop} {x : C} {motive : (a : C) → SE.Persistence.Reach r x a → Prop} {a : C} (t : SE.Persistence.Reach r x a), (∀ (a : C) (t : SE.Persistence.Reach r x a), SE.Persistence.Reach.below t → motive a t) → motive a t
+< SE.Persistence.Reach.casesOn | def | ∀ {C : Type} {r : C → C → Prop} {x : C} {motive : (a : C) → SE.Persistence.Reach r x a → Prop} {a : C} (t : SE.Persistence.Reach r x a), motive x ⋯ → (∀ {y z : C} (a : SE.Persistence.Reach r x y) (a_1 : r y z), motive z ⋯) → motive a t
+---
+> SE.Persistence.Reach | def | {C : Type} → (C → C → Prop) → C → C → Prop
+185,187c167
+< SE.Persistence.Reach.rec | recursor | ∀ {C : Type} {r : C → C → Prop} {x : C} {motive : (a : C) → SE.Persistence.Reach r x a → Prop}, motive x ⋯ → (∀ {y z : C} (a : SE.Persistence.Reach r x y) (a_1 : r y z), motive y a → motive z ⋯) → ∀ {a : C} (t : SE.Persistence.Reach r x a), motive a t
+< SE.Persistence.Reach.recOn | def | ∀ {C : Type} {r : C → C → Prop} {x : C} {motive : (a : C) → SE.Persistence.Reach r x a → Prop} {a : C} (t : SE.Persistence.Reach r x a), motive x ⋯ → (∀ {y z : C} (a : SE.Persistence.Reach r x y) (a_1 : r y z), motive y a → motive z ⋯) → motive a t
+< SE.Persistence.Reach.refl | constructor | ∀ {C : Type} {r : C → C → Prop} {x : C}, SE.Persistence.Reach r x x
+---
+> SE.Persistence.Reach.refl | theorem | ∀ {C : Type} {r : C → C → Prop} {x : C}, SE.Persistence.Reach r x x
+190c170
+< SE.Persistence.Reach.tail | constructor | ∀ {C : Type} {r : C → C → Prop} {x y z : C}, SE.Persistence.Reach r x y → r y z → SE.Persistence.Reach r x z
+---
+> SE.Persistence.Reach.tail | theorem | ∀ {C : Type} {r : C → C → Prop} {x y z : C}, SE.Persistence.Reach r x y → r y z → SE.Persistence.Reach r x z

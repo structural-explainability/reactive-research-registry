@@ -1,0 +1,19 @@
+# Checks OldNewClosures.lean.
+# WHY: Persistence is pinned to v0.10.0, the last release with its own closures.
+# OBS: mathlib-mini is a local path until the relation module is committed.
+#      Replace it with the commit to rebuild from public sources.
+
+name = "old-new-closures"
+defaultTargets = ["OldNewClosures"]
+
+[[require]]
+name = "mathlib-mini"
+path = "C:/Repos/mathlib-mini"
+
+[[require]]
+name = "se-theory-persistence"
+git = "https://github.com/structural-explainability/se-theory-persistence.git"
+rev = "v0.10.0"
+
+[[lean_lib]]
+name = "OldNewClosures"

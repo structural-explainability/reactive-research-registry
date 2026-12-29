@@ -1,0 +1,19 @@
+# Checks OldNewClosures.lean.
+# WHY: Persistence is pinned to v0.10.0, the last release with its own closures.
+# OBS: Both dependencies are released versions, so this builds from public sources.
+
+name = "old-new-closures"
+defaultTargets = ["OldNewClosures"]
+
+[[require]]
+name = "mathlib-mini"
+git = "https://github.com/mathlib-mini/mathlib-mini.git"
+rev = "v0.3.0"
+
+[[require]]
+name = "se-theory-persistence"
+git = "https://github.com/structural-explainability/se-theory-persistence.git"
+rev = "v0.10.0"
+
+[[lean_lib]]
+name = "OldNewClosures"

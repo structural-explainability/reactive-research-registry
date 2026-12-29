@@ -1,7 +1,9 @@
 # ============================================================
-# .pre-commit-config.yaml (ALL-PY-SRC-REPOS)
+# .pre-commit-config.yaml (ALL-PY-SRC-REPOS + CUSTOM)
 # ============================================================
-# Updated: 2026-09-25
+# Updated: 2026-12-29
+#
+# CUSTOM: Excludes changes/ and snapshots/. Records are kept exactly as produced.
 #
 # REQ: Professional projects using Python src/ SHOULD include git hooks.
 # WHY: Minimize git diffs, catch common issues early, and support collaboration.
@@ -28,6 +30,8 @@
 exclude: |
   (?x)^(
     .*\.egg-info/|
+    changes/|
+    snapshots/|
     .*\.log|
     \.coverage|
     \.DS_Store|

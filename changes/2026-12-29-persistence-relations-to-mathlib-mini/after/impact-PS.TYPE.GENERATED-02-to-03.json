@@ -1,0 +1,65 @@
+{
+  "change_basis": "snapshot comparison",
+  "change_detected": true,
+  "command": "impact",
+  "depth": "transitive",
+  "edges": [],
+  "format_version": 1,
+  "identifier": "object:PS.TYPE.GENERATED",
+  "nodes": [
+    {
+      "content_digest": "9184c004a930820d010333f0572caf5ddd4947034f43e9e45ba2955f32ff92fc",
+      "definitions": [
+        {
+          "adapter": "RR",
+          "content_digest": "561c6f714e84ffa272a5c4a89a7a2e4366eddc0bb9df09d3820354e543e43270",
+          "organization": "structural-explainability",
+          "project": "repo:se-theory-persistence",
+          "repository": "se-theory-persistence",
+          "revision": "92cfdc0913eea89db3e408ededcb6765efc677b3",
+          "source_line": 88,
+          "source_path": "SE/Persistence/Relation/Generated.lean",
+          "state": "working"
+        }
+      ],
+      "id": "object:PS.TYPE.GENERATED",
+      "kind": "object",
+      "label": "PS.TYPE.GENERATED",
+      "resolution": "resolved"
+    }
+  ],
+  "obligations": [],
+  "previous_snapshot_id": "sha256:93739946b1397699d48c11983a3dd3fb7d70a6a62b3580b8246dfa1306bd1124",
+  "selected_relations": [
+    "depends-on",
+    "derives-from",
+    "evaluates",
+    "formalizes",
+    "implements",
+    "pilots",
+    "should-revalidate",
+    "specifies",
+    "tests"
+  ],
+  "snapshot_id": "sha256:511203430d01b0da69eccad08ed87be24215f1ed7a2d1aae2c1119c040128fbd",
+  "source": {
+    "content_digest": "9184c004a930820d010333f0572caf5ddd4947034f43e9e45ba2955f32ff92fc",
+    "definitions": [
+      {
+        "adapter": "RR",
+        "content_digest": "561c6f714e84ffa272a5c4a89a7a2e4366eddc0bb9df09d3820354e543e43270",
+        "organization": "structural-explainability",
+        "project": "repo:se-theory-persistence",
+        "repository": "se-theory-persistence",
+        "revision": "92cfdc0913eea89db3e408ededcb6765efc677b3",
+        "source_line": 88,
+        "source_path": "SE/Persistence/Relation/Generated.lean",
+        "state": "working"
+      }
+    ],
+    "id": "object:PS.TYPE.GENERATED",
+    "kind": "object",
+    "label": "PS.TYPE.GENERATED",
+    "resolution": "resolved"
+  }
+}
